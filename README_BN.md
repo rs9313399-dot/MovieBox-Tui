@@ -8,7 +8,7 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/mesamirh/MovieBox-Tui/ci.yml?branch=main&label=CI&logo=github&style=flat)](https://github.com/mesamirh/MovieBox-Tui/actions/workflows/ci.yml)
 [![crates.io](https://img.shields.io/crates/v/moviebox-tui.svg?logo=rust&style=flat)](https://crates.io/crates/moviebox-tui)
-[![License](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg?style=flat)](#license)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat)](#license)
 [![Telegram](https://img.shields.io/badge/Telegram-Channel-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/getfromme)
 </div>
 
@@ -155,7 +155,7 @@ MovieBox-TUI সম্পূর্ণ টেলিমেট্রি ও ট্�
 
 ## লাইসেন্স
 
-এই প্রজেক্টটি [MIT](LICENSE-MIT) অথবা [Apache-2.0](LICENSE-APACHE) লাইসেন্সের অধীনে প্রকাশিত।
+এই প্রজেক্টটি [MIT License](LICENSE)-এর অধীনে প্রকাশিত।
 
 ## দাবিত্যাগ (Disclaimer)
 
